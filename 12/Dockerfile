@@ -8,7 +8,7 @@ RUN apk add --no-cache \
   build-base=0.5-r2 \
   curl=7.69.1-r1 \
   docker=19.03.12-r0 \
-  git=2.26.2-r0 \
+  git=2.54.0-r0 \
   jq=1.6-r1 \
   mysql-client=10.4.13-r0 \
   openssh-client=8.3_p1-r0 \
