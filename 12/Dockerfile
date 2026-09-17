@@ -5,7 +5,7 @@ LABEL maintainer "Leonardo Gatica <lgatica@protonmail.com>"
 # Install build dependencies
 # hadolint ignore=SC2034
 RUN apk add --no-cache \
-  build-base=0.5-r2 \
+  build-base=0.5-r4 \
   curl=7.69.1-r1 \
   docker=19.03.12-r0 \
   git=2.26.2-r0 \

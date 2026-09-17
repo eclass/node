@@ -5,7 +5,7 @@ LABEL maintainer "Developer eClass <developer@eclass.cl>"
 # Install build dependencies
 # hadolint ignore=SC2034
 RUN apk add --no-cache \
-  build-base=0.5-r3 \
+  build-base=0.5-r4 \
   curl=8.5.0-r0 \
   docker=20.10.16-r0 \
   git=2.34.8-r0 \
