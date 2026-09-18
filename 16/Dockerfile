@@ -9,7 +9,7 @@ RUN apk add --no-cache \
   curl=8.5.0-r0 \
   docker=20.10.16-r0 \
   git=2.34.8-r0 \
-  jq=1.6-r1 \
+  jq=1.8.2-r0 \
   mysql-client=10.6.14-r0 \
   openssh-client-default=8.8_p1-r1 \
   py3-pip=20.3.4-r1 \
